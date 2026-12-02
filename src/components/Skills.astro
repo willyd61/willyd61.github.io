@@ -24,36 +24,29 @@ const pillars = [
 ];
 ---
 
-<section id="pillars" class="section-band pillars-section">
-  <div class="site-shell">
-    <div class="section-intro split-intro">
-      <div>
-        <p class="section-index">Three operating disciplines</p>
-        <h2>Observe. Automate. Operationalize.</h2>
-      </div>
-      <p>Foundational network-management depth meets modern automation and observability. The tools change; the operating model stays disciplined.</p>
-    </div>
+<section id="pillars" class="card" aria-labelledby="pillars-h">
+  <h2 id="pillars-h">Observe. Automate. Operationalize.</h2>
+  <p class="kicker">Three operating disciplines</p>
+  <p class="summary">Foundational network-management depth meets modern automation and observability. The tools change; the operating model stays disciplined.</p>
 
-    <div class="pillar-rail">
-      {pillars.map((pillar) => (
-        <article class="pillar-item">
-          <span class="pillar-number">{pillar.number}</span>
-          <h3>{pillar.title}</h3>
-          <p class="pillar-statement">{pillar.statement}</p>
-          <p class="pillar-detail">{pillar.detail}</p>
-          <div class="tag-row">
-            {pillar.tags.map((tag) => <span>{tag}</span>)}
-          </div>
-        </article>
-      ))}
-    </div>
+  <div class="stack">
+    {pillars.map((pillar) => (
+      <article class="role pillar">
+        <div class="role-head">
+          <h3><span class="num">{pillar.number}</span> {pillar.title}</h3>
+        </div>
+        <p class="role-title">{pillar.statement}</p>
+        <p class="lead">{pillar.detail}</p>
+        <ul class="chips">
+          {pillar.tags.map((tag, i) => <li class={['c-blue','c-green','c-purple','c-yellow'][i % 4]}>{tag}</li>)}
+        </ul>
+      </article>
+    ))}
+  </div>
 
-    <div class="code-architecture">
-      <div>
-        <p class="section-index">Code-enabled architecture</p>
-        <h3>When architecture needs code, I build the missing piece.</h3>
-      </div>
-      <p>Development is part of the architecture toolkit: integrations, automation, validation, data handling and the glue between platforms.</p>
-    </div>
+  <div class="callout">
+    <p class="kicker">Code-enabled architecture</p>
+    <h3>When architecture needs code, I build the missing piece.</h3>
+    <p>Development is part of the architecture toolkit: integrations, automation, validation, data handling and the glue between platforms.</p>
   </div>
 </section>

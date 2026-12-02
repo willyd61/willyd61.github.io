@@ -15,7 +15,7 @@ const { title, description } = Astro.props;
     <meta name="description" content={description} />
     <meta name="keywords" content="Enterprise NetOps Architect, Observability Architect, Network Automation, NMS, SNMP, Nautobot, F5 BIG-IP, Ansible, Python, OpenTelemetry, Grafana, Prometheus, William Lipford" />
     <meta name="author" content="William Lipford" />
-    <meta name="theme-color" content="#071019" />
+    <meta name="theme-color" content="#f7f7fc" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://willyd61.github.io/" />
     <meta property="og:title" content={title} />
@@ -27,7 +27,10 @@ const { title, description } = Astro.props;
     <meta property="twitter:image" content="https://willyd61.github.io/og-image.png" />
     <link rel="canonical" href="https://willyd61.github.io/" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" />
     <meta name="generator" content={Astro.generator} />
   </head>
-  <body class="min-h-screen"><slot /></body>
+  <body><slot /></body>
 </html>
