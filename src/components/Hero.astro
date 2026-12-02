@@ -1,47 +1,34 @@
 ---
-const stats = [
-  { label: 'Years', value: '25+' },
-  { label: 'Devices', value: '75,000+' },
-  { label: 'Availability', value: '99.999%' },
-  { label: 'Delivery', value: 'Idea → POC → Prod' }
-];
+const focus = ['Observe', 'Automate', 'Operationalize', 'NMS', 'SNMP', 'Telemetry', 'Observability', 'Python', 'Ansible', 'APIs', 'Nautobot', 'HA / DR', 'Validation', 'Mentoring', 'POC → Prod'];
 ---
 
-<section class="hero-shell">
-  <div class="hero-grid" aria-hidden="true"></div>
-  <div class="hero-orbit hero-orbit-one" aria-hidden="true"></div>
-  <div class="hero-orbit hero-orbit-two" aria-hidden="true"></div>
+<aside class="sidebar" aria-label="Profile">
+  <div class="side-inner">
+    <div class="avatar" aria-hidden="true">WL</div>
+    <p class="eyebrow">Enterprise NetOps &amp; Observability Architect</p>
+    <p class="brand-name">William Lipford</p>
+    <p class="headline-role">Carolina Beach, North Carolina</p>
 
-  <div class="site-shell hero-content">
-    <nav class="hero-nav" aria-label="Primary">
-      <a href="#top" class="wordmark">William Lipford</a>
-      <div class="hero-nav-links">
-        <a href="#pillars">Capabilities</a>
-        <a href="#projects">Projects</a>
-        <a href="#trust">Trust</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
-
-    <div class="hero-copy" id="top">
-      <p class="hero-role">Enterprise NetOps &amp; Observability Architect</p>
-      <h1>I turn large, multi-vendor operational networks into observable, automated, reliable platforms.</h1>
-      <p class="hero-subcopy">I bridge technical and business audiences, turning deep systems work into clear outcomes leaders can act on.</p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn-primary">Explore flagship work</a>
-        <a href="#contact" class="btn-secondary">Start a conversation</a>
+    <div class="side-block">
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li><a href="mailto:spamwilly@gmail.com">spamwilly@gmail.com</a></li>
+        <li><a href="https://linkedin.com/in/williamlipford" target="_blank" rel="noopener noreferrer">linkedin.com/in/williamlipford</a></li>
+        <li><a href="https://github.com/willyd61" target="_blank" rel="noopener noreferrer">github.com/willyd61</a></li>
+      </ul>
+      <div class="resume-col">
+        <a class="coral-btn" href="/resume.pdf" download>
+          <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          Download Full Resume
+        </a>
       </div>
     </div>
 
-    <div class="hero-stats" aria-label="Professional scale">
-      {stats.map((stat) => (
-        <div class="hero-stat">
-          <strong>{stat.value}</strong>
-          <span>{stat.label}</span>
-        </div>
-      ))}
+    <div class="side-block">
+      <h2>Focus</h2>
+      <ul class="chips side-chips">
+        {focus.map((item) => <li>{item}</li>)}
+      </ul>
     </div>
-
-    <p class="hero-waterline">I raise the waterline — building systems, standards, and teams that operate better after I leave.</p>
   </div>
-</section>
+</aside>

@@ -54,38 +54,29 @@ const projects = [
 ];
 ---
 
-<section id="projects" class="section-band projects-section">
-  <div class="site-shell">
-    <div class="section-intro split-intro">
-      <div>
-        <p class="section-index">Flagship work</p>
-        <h2>Five enterprise patterns. Real implementation depth.</h2>
-      </div>
-      <p>Built as an interview proof deck: fast to scan, with enough architecture detail to go deep when the conversation does.</p>
-    </div>
+<section id="projects" class="block" aria-labelledby="projects-h">
+  <p class="kicker">Flagship work</p>
+  <h2 id="projects-h">Five enterprise patterns. Real implementation depth.</h2>
+  <p class="summary">Built as an interview proof deck: fast to scan, with enough architecture detail to go deep when the conversation does.</p>
 
-    <div class="project-list">
-      {projects.map((project) => (
-        <article class="project-row">
-          <div class="project-number">{project.number}</div>
-          <div class="project-main">
-            <p class="project-category">{project.category}</p>
-            <h3>{project.title}</h3>
-            <p class="project-summary">{project.summary}</p>
-            <ul>
-              {project.points.map((point) => <li>{point}</li>)}
-            </ul>
-            <div class="tag-row">
-              {project.stack.map((item) => <span>{item}</span>)}
-            </div>
-            {project.link && <a class="project-link" href={project.link} target="_blank" rel="noopener noreferrer">View implementation guide →</a>}
-          </div>
-          <div class="project-proof">
-            <div><span>Scale</span><strong>{project.scale}</strong></div>
-            <div><span>Outcome</span><strong>{project.outcome}</strong></div>
-          </div>
-        </article>
-      ))}
-    </div>
+  <div class="timeline">
+    {projects.map((project) => (
+      <article class="role project">
+        <p class="kicker"><span class="num">{project.number}</span> {project.category}</p>
+        <h3>{project.title}</h3>
+        <p class="lead">{project.summary}</p>
+        <ul>
+          {project.points.map((point) => <li>{point}</li>)}
+        </ul>
+        <ul class="chips cert-chips">
+          {project.stack.map((item) => <li>{item}</li>)}
+        </ul>
+        <div class="proof">
+          <div><span>Scale</span><strong>{project.scale}</strong></div>
+          <div><span>Outcome</span><strong>{project.outcome}</strong></div>
+        </div>
+        {project.link && <a class="project-link" href={project.link} target="_blank" rel="noopener noreferrer">View implementation guide →</a>}
+      </article>
+    ))}
   </div>
 </section>

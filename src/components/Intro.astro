@@ -1,0 +1,38 @@
+---
+const stats = [
+  { label: 'Years', value: '25+' },
+  { label: 'Devices', value: '75,000+' },
+  { label: 'Availability', value: '99.999%' },
+  { label: 'Delivery', value: 'Idea → POC → Prod' }
+];
+---
+
+<header class="top" id="top">
+  <nav class="nav" aria-label="Primary">
+    <ul>
+      <li><a href="#pillars">Capabilities</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#trust">Trust</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <h1>I turn large, multi-vendor operational networks into observable, automated, reliable platforms.</h1>
+  <p class="summary">I bridge technical and business audiences, turning deep systems work into clear outcomes leaders can act on.</p>
+  <div class="hero-actions">
+    <a href="#projects" class="coral-btn solid">Explore flagship work</a>
+    <a href="#contact" class="coral-btn ghost">Start a conversation</a>
+  </div>
+
+  <div class="hero-stats" aria-label="Professional scale">
+    {stats.map((stat) => (
+      <div class="hero-stat">
+        <strong>{stat.value}</strong>
+        <span>{stat.label}</span>
+      </div>
+    ))}
+  </div>
+
+  <p class="waterline">I raise the waterline — building systems, standards, and teams that operate better after I leave.</p>
+</header>

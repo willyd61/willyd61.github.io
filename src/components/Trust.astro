@@ -18,23 +18,17 @@ const recommendations = [
 ];
 ---
 
-<section id="trust" class="section-band trust-section">
-  <div class="site-shell">
-    <div class="section-intro split-intro">
-      <div>
-        <p class="section-index">Proof of trust</p>
-        <h2>Trusted by leaders, managers &amp; peers.</h2>
-      </div>
-      <p>The technical story is stronger when the people who worked alongside it independently say the same thing.</p>
-    </div>
+<section id="trust" class="block" aria-labelledby="trust-h">
+  <p class="kicker">Proof of trust</p>
+  <h2 id="trust-h">Trusted by leaders, managers &amp; peers.</h2>
+  <p class="summary">The technical story is stronger when the people who worked alongside it independently say the same thing.</p>
 
-    <div class="trust-grid">
-      {recommendations.map((item) => (
-        <figure class="trust-quote">
-          <blockquote>“{item.quote}”</blockquote>
-          <figcaption><strong>{item.source}</strong><span>{item.context}</span></figcaption>
-        </figure>
-      ))}
-    </div>
+  <div class="card-grid three">
+    {recommendations.map((item) => (
+      <figure class="tile quote">
+        <blockquote>“{item.quote}”</blockquote>
+        <figcaption><strong>{item.source}</strong><span>{item.context}</span></figcaption>
+      </figure>
+    ))}
   </div>
 </section>
